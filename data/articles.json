@@ -1,5 +1,183 @@
 [
   {
+    "id": "8d7a43a02c4a107a5ade",
+    "title": "Bullpen Reinforcements Not a Priority For the Dodgers",
+    "source": "Yahoo Sports",
+    "author": "Aaron Coloma",
+    "url": "https://sports.yahoo.com/mlb/articles/bullpen-reinforcements-not-priority-dodgers-000000639.html",
+    "published_iso": "2026-12-07T00:00:00+00:00",
+    "published_rfc2822": "Mon, 07 Dec 2026 00:00:00 +0000",
+    "body": "The Los Angeles Dodgers officially entered the lockout down two big pieces of their bullpen, with Alex Vesia and Evan Phillips leaving Los Angeles to join the New York Mets and Atlanta Braves on three-year deals.\nDespite the two new holes in their bullpen, Katie Woo and Fabian Ardaya of The Athletic report the Dodgers aren't in a rush to make any reliever acquisitions.\n\"Los Angeles let veteran relievers Evan Phillips and Alex Vesia walk,\" they wrote. \"To replace them, the club could add an experienced reliever alongside Tanner Scott to set up closer Edwin Díaz.\n\"But adding a reliever isn't seen as a dire need, according to a source familiar with the Dodgers' thinking who spoke anonymously to talk freely about the team's plans. The Dodgers did not have much flexibility (in terms of options) in their bullpen last year, and they've preferred rotating in arms to best match up against opponents.\"\nWhat Are the Dodgers' Current Bullpen Options?\nThe Dodgers have some established relievers still remaining on their roster, with Tanner Scott and Edwin Diaz being their best options.\nIn addition to those two, Brock Stewart, Jack Dreyer and Edgardo Henriquez all pitched regularly in the bullpen last season. Beyond those five pitchers, the Dodgers mostly have fringe players who manager Dave Roberts used for matchups last season, such as Kyle Hurt and Will Klein.\nThis opens the door for some of their players who spent the most—if not all—of last season in the minors. Jackson Ferris will get a real shot at cracking the bigs, likely in a similar role to Knack and Bobby Miller towards the end of the 2026 season, and Paul Gervase could see an extended run in MLB after he allowed two runs through 7.2 innings last year.\nThey also brought in a few players on minor-league deals like Zack Kelly and Robert Stephenson, who are MLB-caliber arms and can slot in if needed.\nAdditionally, the Dodgers' surplus of starters allows players like Justin Wrobleski, Emmet Sheehan and Gavin Stone to work in relief rather than in the rotation.\nPlayers flew off of the market in the days leading up to the lockout, so the Dodgers could stand pat and put together a solid bullpen should they avoid the injury bug in 2027.\nDo you want the Dodgers to add more relievers?",
+    "article_date": "2026-12-07",
+    "tracked_people": [
+      {
+        "name": "Justin Wrobleski",
+        "role": "Starting Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 16,
+        "batch": 1
+      },
+      {
+        "name": "Tanner Scott",
+        "role": "Relief Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 17,
+        "batch": 1
+      },
+      {
+        "name": "Evan Phillips",
+        "role": "Relief Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 18,
+        "batch": 1
+      },
+      {
+        "name": "Edgardo Henriquez",
+        "role": "Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 19,
+        "batch": 1
+      },
+      {
+        "name": "Jack Dreyer",
+        "role": "Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 20,
+        "batch": 1
+      },
+      {
+        "name": "Edwin Díaz",
+        "role": "Relief Pitcher",
+        "status": "Injured List",
+        "type": "player",
+        "id": 26,
+        "batch": 2
+      },
+      {
+        "name": "Will Klein",
+        "role": "Pitcher",
+        "status": "Injured List",
+        "type": "player",
+        "id": 28,
+        "batch": 2
+      },
+      {
+        "name": "Gavin Stone",
+        "role": "Pitcher",
+        "status": "60-day Injured List",
+        "type": "player",
+        "id": 29,
+        "batch": 2
+      },
+      {
+        "name": "Emmet Sheehan",
+        "role": "Pitcher",
+        "status": "60-day Injured List",
+        "type": "player",
+        "id": 30,
+        "batch": 2
+      },
+      {
+        "name": "Dave Roberts",
+        "role": "Manager",
+        "status": "Coaching Staff",
+        "type": "staff",
+        "id": 32,
+        "batch": 2
+      },
+      {
+        "name": "Paul Gervase",
+        "role": "Pitcher",
+        "status": "Minors",
+        "type": "player",
+        "id": 44,
+        "batch": 1
+      },
+      {
+        "name": "Kyle Hurt",
+        "role": "Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 46,
+        "batch": 1
+      },
+      {
+        "name": "Bobby Miller",
+        "role": "Pitcher",
+        "status": "Minors",
+        "type": "player",
+        "id": 50,
+        "batch": 2
+      },
+      {
+        "name": "Brock Stewart",
+        "role": "Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 51,
+        "batch": 2
+      },
+      {
+        "name": "Alex Vesia",
+        "role": "Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 52,
+        "batch": 2
+      }
+    ],
+    "source_languages": [],
+    "source_countries": [
+      "US English"
+    ],
+    "discovery_sources": [
+      "Google News"
+    ],
+    "original_title": "Bullpen Reinforcements Not a Priority For the Dodgers",
+    "original_body": "The Los Angeles Dodgers officially entered the lockout down two big pieces of their bullpen, with Alex Vesia and Evan Phillips leaving Los Angeles to join the New York Mets and Atlanta Braves on three-year deals.\nDespite the two new holes in their bullpen, Katie Woo and Fabian Ardaya of The Athletic report the Dodgers aren't in a rush to make any reliever acquisitions.\n\"Los Angeles let veteran relievers Evan Phillips and Alex Vesia walk,\" they wrote. \"To replace them, the club could add an experienced reliever alongside Tanner Scott to set up closer Edwin Díaz.\n\"But adding a reliever isn't seen as a dire need, according to a source familiar with the Dodgers' thinking who spoke anonymously to talk freely about the team's plans. The Dodgers did not have much flexibility (in terms of options) in their bullpen last year, and they've preferred rotating in arms to best match up against opponents.\"\nWhat Are the Dodgers' Current Bullpen Options?\nThe Dodgers have some established relievers still remaining on their roster, with Tanner Scott and Edwin Diaz being their best options.\nIn addition to those two, Brock Stewart, Jack Dreyer and Edgardo Henriquez all pitched regularly in the bullpen last season. Beyond those five pitchers, the Dodgers mostly have fringe players who manager Dave Roberts used for matchups last season, such as Kyle Hurt and Will Klein.\nThis opens the door for some of their players who spent the most—if not all—of last season in the minors. Jackson Ferris will get a real shot at cracking the bigs, likely in a similar role to Knack and Bobby Miller towards the end of the 2026 season, and Paul Gervase could see an extended run in MLB after he allowed two runs through 7.2 innings last year.\nThey also brought in a few players on minor-league deals like Zack Kelly and Robert Stephenson, who are MLB-caliber arms and can slot in if needed.\nAdditionally, the Dodgers' surplus of starters allows players like Justin Wrobleski, Emmet Sheehan and Gavin Stone to work in relief rather than in the rotation.\nPlayers flew off of the market in the days leading up to the lockout, so the Dodgers could stand pat and put together a solid bullpen should they avoid the injury bug in 2027.\nDo you want the Dodgers to add more relievers?",
+    "rss_title": "Bullpen Reinforcements Not a Priority For the Dodgers",
+    "rss_body": "The Los Angeles Dodgers officially entered the lockout down two big pieces of their bullpen, with Alex Vesia and Evan Phillips leaving Los Angeles to join the New York Mets and Atlanta Braves on three-year deals.\nDespite the two new holes in their bullpen, Katie Woo and Fabian Ardaya of The Athletic report the Dodgers aren't in a rush to make any reliever acquisitions.\n\"Los Angeles let veteran relievers Evan Phillips and Alex Vesia walk,\" they wrote. \"To replace them, the club could add an experienced reliever alongside Tanner Scott to set up closer Edwin Díaz.\n\"But adding a reliever isn't seen as a dire need, according to a source familiar with the Dodgers' thinking who spoke anonymously to talk freely about the team's plans. The Dodgers did not have much flexibility (in terms of options) in their bullpen last year, and they've preferred rotating in arms to best match up against opponents.\"\nWhat Are the Dodgers' Current Bullpen Options?\nThe Dodgers have some established relievers still remaining on their roster, with Tanner Scott and Edwin Diaz being their best options.\nIn addition to those two, Brock Stewart, Jack Dreyer and Edgardo Henriquez all pitched regularly in the bullpen last season. Beyond those five pitchers, the Dodgers mostly have fringe players who manager Dave Roberts used for matchups last season, such as Kyle Hurt and Will Klein.\nThis opens the door for some of their players who spent the most—if not all—of last season in the minors. Jackson Ferris will get a real shot at cracking the bigs, likely in a similar role to Knack and Bobby Miller towards the end of the 2026 season, and Paul Gervase could see an extended run in MLB after he allowed two runs through 7.2 innings last year.\nThey also brought in a few players on minor-league deals like Zack Kelly and Robert Stephenson, who are MLB-caliber arms and can slot in if needed.\nAdditionally, the Dodgers' surplus of starters allows players like Justin Wrobleski, Emmet Sheehan and Gavin Stone to work in relief rather than in the rotation.\nPlayers flew off of the market in the days leading up to the lockout, so the Dodgers could stand pat and put together a solid bullpen should they avoid the injury bug in 2027.\nDo you want the Dodgers to add more relievers?",
+    "translation_status": "fallback_original"
+  },
+  {
+    "id": "510f8ff0c8e3d49176a4",
+    "title": "Dodgers closer shares thoughts on salary cap & CBA negotiations",
+    "source": "Dodger Blue",
+    "author": "Matt Borelli",
+    "url": "https://dodgerblue.com/edwin-diaz-hopes-salary-cap-isnt-included-in-next-cba/2026/12/06/",
+    "published_iso": "2026-12-06T22:20:54+00:00",
+    "published_rfc2822": "Sun, 06 Dec 2026 22:20:54 +0000",
+    "body": "Major League Baseball is in the midst of a grueling labor war with the Players Association (MLBPA) after team owners locked out the sport following the expiration of the 2022-26 collective bargaining agreement (CBA).\nThe biggest issue at hand is the possible implementation of a salary cap and floor in the next CBA. MLB claims they are necessary to improve competitive balance, while players remain opposed to any measure that would limit their earning potential.\nEdwin Díaz, who is back home in his native Puerto Rico, reiterated the importance of a new CBA being worked out without taking away players’ freedoms, via Fernando Ribas Reyes of El Nuevo Día.\n“If they implement a salary cap, teams like the Dodgers and others with high payrolls will take years to get their payrolls where the owners want them to be. The Dodgers and other teams have many players on very long, multi-year contracts. At the end of the day, we don’t want a salary cap. We haven’t had one since the beginning of baseball. We’re fighting for our rights. We hope to God that we can reach an agreement without it,” he emphasized.\nAs Díaz noted, the Los Angeles Dodgers would likely be one of the most affected teams by a potential salary cap system. The uncertainty of MLB’s economics has played a role in their quiet offseason so far, as Clay Holmes was their only Major League free agent signing prior to the work stoppage.\nMLB currently holds the distinction of being the only major sports league in North America without a salary cap system. That is something the players obviously want to hold on to, but it remains to be seen if team owners will budge on their demands.\nWith neither side backing down to this point, many are expecting a prolonged lockout that could threaten the start of the 2027 season. The last time MLB lost games was during the 1994-95 players’ strike, which most notably resulted in the 1994 postseason being canceled.\nPlayers can opt into MLB stipend program during lockout\nIf the MLB lockout drags into next spring, players will not be paid at the same times they normally would. To help alleviate the issue, the union is planning to provide stipends to players.\nHowever, the MLBPA’s stipend program requires players to opt into it, and many are reportedly going to pass on that opportunity. The stipend program is primarily designed for players protected on a 40-man roster but not yet in the Majors, and those who have not yet reached arbitration or free agency.\nHave you subscribed to the Dodger Blue YouTube channel? Be sure to ring the notification bell to watch player interviews, participate in shows and giveaways, and stay up to date on all Dodgers news and rumors!",
+    "article_date": "2026-12-06",
+    "tracked_people": [
+      {
+        "name": "Edwin Díaz",
+        "role": "Relief Pitcher",
+        "status": "Injured List",
+        "type": "player",
+        "id": 26,
+        "batch": 2
+      }
+    ],
+    "source_languages": [],
+    "source_countries": [
+      "US English"
+    ],
+    "discovery_sources": [
+      "Google News"
+    ],
+    "original_title": "Dodgers closer shares thoughts on salary cap & CBA negotiations",
+    "original_body": "Major League Baseball is in the midst of a grueling labor war with the Players Association (MLBPA) after team owners locked out the sport following the expiration of the 2022-26 collective bargaining agreement (CBA).\nThe biggest issue at hand is the possible implementation of a salary cap and floor in the next CBA. MLB claims they are necessary to improve competitive balance, while players remain opposed to any measure that would limit their earning potential.\nEdwin Díaz, who is back home in his native Puerto Rico, reiterated the importance of a new CBA being worked out without taking away players’ freedoms, via Fernando Ribas Reyes of El Nuevo Día.\n“If they implement a salary cap, teams like the Dodgers and others with high payrolls will take years to get their payrolls where the owners want them to be. The Dodgers and other teams have many players on very long, multi-year contracts. At the end of the day, we don’t want a salary cap. We haven’t had one since the beginning of baseball. We’re fighting for our rights. We hope to God that we can reach an agreement without it,” he emphasized.\nAs Díaz noted, the Los Angeles Dodgers would likely be one of the most affected teams by a potential salary cap system. The uncertainty of MLB’s economics has played a role in their quiet offseason so far, as Clay Holmes was their only Major League free agent signing prior to the work stoppage.\nMLB currently holds the distinction of being the only major sports league in North America without a salary cap system. That is something the players obviously want to hold on to, but it remains to be seen if team owners will budge on their demands.\nWith neither side backing down to this point, many are expecting a prolonged lockout that could threaten the start of the 2027 season. The last time MLB lost games was during the 1994-95 players’ strike, which most notably resulted in the 1994 postseason being canceled.\nPlayers can opt into MLB stipend program during lockout\nIf the MLB lockout drags into next spring, players will not be paid at the same times they normally would. To help alleviate the issue, the union is planning to provide stipends to players.\nHowever, the MLBPA’s stipend program requires players to opt into it, and many are reportedly going to pass on that opportunity. The stipend program is primarily designed for players protected on a 40-man roster but not yet in the Majors, and those who have not yet reached arbitration or free agency.\nHave you subscribed to the Dodger Blue YouTube channel? Be sure to ring the notification bell to watch player interviews, participate in shows and giveaways, and stay up to date on all Dodgers news and rumors!",
+    "rss_title": "Dodgers closer shares thoughts on salary cap & CBA negotiations",
+    "rss_body": "Major League Baseball is in the midst of a grueling labor war with the Players Association (MLBPA) after team owners locked out the sport following the expiration of the 2022-26 collective bargaining agreement (CBA).\nThe biggest issue at hand is the possible implementation of a salary cap and floor in the next CBA. MLB claims they are necessary to improve competitive balance, while players remain opposed to any measure that would limit their earning potential.\nEdwin Díaz, who is back home in his native Puerto Rico, reiterated the importance of a new CBA being worked out without taking away players’ freedoms, via Fernando Ribas Reyes of El Nuevo Día.\n“If they implement a salary cap, teams like the Dodgers and others with high payrolls will take years to get their payrolls where the owners want them to be. The Dodgers and other teams have many players on very long, multi-year contracts. At the end of the day, we don’t want a salary cap. We haven’t had one since the beginning of baseball. We’re fighting for our rights. We hope to God that we can reach an agreement without it,” he emphasized.\nAs Díaz noted, the Los Angeles Dodgers would likely be one of the most affected teams by a potential salary cap system. The uncertainty of MLB’s economics has played a role in their quiet offseason so far, as Clay Holmes was their only Major League free agent signing prior to the work stoppage.\nMLB currently holds the distinction of being the only major sports league in North America without a salary cap system. That is something the players obviously want to hold on to, but it remains to be seen if team owners will budge on their demands.\nWith neither side backing down to this point, many are expecting a prolonged lockout that could threaten the start of the 2027 season. The last time MLB lost games was during the 1994-95 players’ strike, which most notably resulted in the 1994 postseason being canceled.\nPlayers can opt into MLB stipend program during lockout\nIf the MLB lockout drags into next spring, players will not be paid at the same times they normally would. To help alleviate the issue, the union is planning to provide stipends to players.\nHowever, the MLBPA’s stipend program requires players to opt into it, and many are reportedly going to pass on that opportunity. The stipend program is primarily designed for players protected on a 40-man roster but not yet in the Majors, and those who have not yet reached arbitration or free agency.\nHave you subscribed to the Dodger Blue YouTube channel? Be sure to ring the notification bell to watch player interviews, participate in shows and giveaways, and stay up to date on all Dodgers news and rumors!",
+    "translation_status": "fallback_original"
+  },
+  {
     "id": "b4d8cd012c45b2a417cd",
     "title": "Can Roki Sasaki Become Dodgers’ Ace After Tarik Skubal Left?",
     "source": "Dodgers Nation",
